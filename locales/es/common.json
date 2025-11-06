@@ -1,0 +1,128 @@
+{
+  "navigation": {
+    "features": "Características",
+    "solution": "Solución",
+    "pricing": "Precios",
+    "about": "Acerca de",
+    "login": "Iniciar sesión",
+    "signUp": "Registrarse"
+  },
+  "hero": {
+    "title": "Construye y envía 10 veces más rápido con NS",
+    "description": "Componentes altamente personalizables de Tailwindcss para crear sitios web y aplicaciones modernas que se vean y se sientan como lo deseas.",
+    "startBuilding": "Comenzar a construir",
+    "requestDemo": "Solicitar una demostración",
+    "meetCustomers": "Conoce a nuestros clientes"
+  },
+  "features": {
+    "badge": "shadcnblocks.com",
+    "heading": "Una colección de componentes construidos con Shadcn y Tailwind",
+    "description": "Únete a nosotros para crear soluciones web impecables.",
+    "tabs": {
+      "boostRevenue": {
+        "label": "Aumentar ingresos",
+        "badge": "Tácticas modernas",
+        "title": "Haz que tu sitio destaque de verdad.",
+        "description": "Descubre nuevas tendencias web que te ayudan a crear sitios elegantes y altamente funcionales que atraen tráfico y convierten clientes potenciales en clientes.",
+        "buttonText": "Ver planes"
+      },
+      "higherEngagement": {
+        "label": "Mayor compromiso",
+        "badge": "Características expertas",
+        "title": "Impulsa tu sitio con diseño de primer nivel.",
+        "description": "Utiliza un diseño estelar para involucrar fácilmente a los usuarios y fortalecer su lealtad. Crea una experiencia perfecta que los haga volver por más.",
+        "buttonText": "Ver herramientas"
+      },
+      "stunningLayouts": {
+        "label": "Diseños impresionantes",
+        "badge": "Soluciones de élite",
+        "title": "Construye una experiencia web avanzada.",
+        "description": "Eleva tu marca con tecnología moderna que capta la atención e impulsa la acción. Crea una experiencia digital que se destaque entre la multitud.",
+        "buttonText": "Ver opciones"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonios",
+    "title": "Lo que dicen nuestros usuarios",
+    "description": "Vea lo que nuestros clientes dicen sobre nosotros.",
+    "items": [
+      {
+        "text": "Este ERP revolucionó nuestras operaciones, simplificando finanzas e inventario. La plataforma en la nube nos mantiene productivos, incluso de forma remota.",
+        "name": "Briana Patton",
+        "role": "Gerente de operaciones"
+      },
+      {
+        "text": "La implementación de este ERP fue fluida y rápida. La interfaz personalizable y fácil de usar hizo que la capacitación del equipo fuera sin esfuerzo.",
+        "name": "Bilal Ahmed",
+        "role": "Gerente de TI"
+      },
+      {
+        "text": "El equipo de soporte es excepcional, guiándonos a través de la configuración y brindando asistencia continua, asegurando nuestra satisfacción.",
+        "name": "Saman Malik",
+        "role": "Líder de atención al cliente"
+      },
+      {
+        "text": "La integración perfecta de este ERP mejoró nuestras operaciones y eficiencia comercial. Muy recomendable por su interfaz intuitiva.",
+        "name": "Omar Raza",
+        "role": "CEO"
+      },
+      {
+        "text": "Sus características robustas y soporte rápido han transformado nuestro flujo de trabajo, haciéndonos significativamente más eficientes.",
+        "name": "Zainab Hussain",
+        "role": "Gerente de proyecto"
+      },
+      {
+        "text": "La implementación fluida superó las expectativas. Simplificó los procesos, mejorando el rendimiento general del negocio.",
+        "name": "Aliza Khan",
+        "role": "Analista de negocios"
+      },
+      {
+        "text": "Nuestras funciones comerciales mejoraron con un diseño fácil de usar y comentarios positivos de los clientes.",
+        "name": "Farhan Siddiqui",
+        "role": "Director de marketing"
+      },
+      {
+        "text": "Entregaron una solución que superó las expectativas, entendiendo nuestras necesidades y mejorando nuestras operaciones.",
+        "name": "Sana Sheikh",
+        "role": "Gerente de ventas"
+      },
+      {
+        "text": "Usando este ERP, nuestra presencia en línea y conversiones mejoraron significativamente, impulsando el rendimiento del negocio.",
+        "name": "Hassan Ali",
+        "role": "Gerente de comercio electrónico"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Preguntas frecuentes",
+    "description": "Aquí hay algunas preguntas y respuestas comunes que puede encontrar al usar Efferd. Si no encuentra la respuesta que busca, no dude en comunicarse.",
+    "contactText": "¿No encuentras lo que buscas? Contacta a nuestro",
+    "contactLink": "equipo de atención al cliente",
+    "questions": [
+      {
+        "title": "¿Qué es Efferd?",
+        "content": "Efferd es una colección de bloques y componentes de Shadcn UI bellamente diseñados, diseñados para ayudar a los desarrolladores a construir sitios web modernos con facilidad."
+      },
+      {
+        "title": "¿Quién puede beneficiarse de Efferd?",
+        "content": "Efferd está construido para fundadores, equipos de producto y agencias que desean acelerar la validación y entrega de ideas."
+      },
+      {
+        "title": "¿Qué características incluye Efferd?",
+        "content": "Efferd ofrece un espacio de trabajo colaborativo donde puede diseñar y construir hermosas aplicaciones web, con bloques de interfaz de usuario reutilizables, automatización de implementación y análisis completos, todo en un solo lugar. Con Efferd, puede optimizar el flujo de trabajo de su equipo y entregar sitios web de alta calidad de manera rápida y eficiente."
+      },
+      {
+        "title": "¿Puedo personalizar componentes en Efferd?",
+        "content": "Sí. Efferd ofrece sistemas de diseño editables y estructuras de código para que pueda adaptar los bloques a su marca y flujo de trabajo."
+      },
+      {
+        "title": "¿Efferd se integra con mis herramientas existentes?",
+        "content": "Efferd se conecta con control de fuente popular, herramientas de diseño y proveedores de nube para adaptarse a su pila actual."
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "Todos los derechos reservados"
+  }
+}

@@ -8,6 +8,8 @@ import { AnimatedGroup } from "@/components/ui/animated-group";
 import { cn } from "@/lib/utils";
 import { useScroll } from "motion/react";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { LanguageSwitcher } from "@/components/language-switcher";
+import { useTranslation } from "@/hooks/useTranslation";
 
 const transitionVariants = {
   item: {
@@ -30,6 +32,8 @@ const transitionVariants = {
 };
 
 export function HeroSection() {
+  const { t } = useTranslation();
+
   return (
     <>
       <main className="overflow-hidden">
@@ -52,12 +56,10 @@ export function HeroSection() {
                   }}
                 >
                   <h1 className="mt-8 max-w-2xl text-balance text-5xl font-medium md:text-6xl lg:mt-16">
-                    Build and Ship 10x faster with NS
+                    {t("hero.title")}
                   </h1>
                   <p className="mt-8 max-w-2xl text-pretty text-lg">
-                    Tailwindcss highly customizable components for building
-                    modern websites and applications that look and feel the way
-                    you mean it.
+                    {t("hero.description")}
                   </p>
                   <div className="mt-12 flex items-center gap-2">
                     <div
@@ -70,7 +72,9 @@ export function HeroSection() {
                         className="rounded-xl px-5 text-base"
                       >
                         <Link href="#link">
-                          <span className="text-nowrap">Start Building</span>
+                          <span className="text-nowrap">
+                            {t("hero.startBuilding")}
+                          </span>
                         </Link>
                       </Button>
                     </div>
@@ -82,7 +86,9 @@ export function HeroSection() {
                       className="h-[42px] rounded-xl px-5 text-base"
                     >
                       <Link href="#link">
-                        <span className="text-nowrap">Request a demo</span>
+                        <span className="text-nowrap">
+                          {t("hero.requestDemo")}
+                        </span>
                       </Link>
                     </Button>
                   </div>
@@ -134,7 +140,7 @@ export function HeroSection() {
                 href="/"
                 className="block text-sm duration-150 hover:opacity-75"
               >
-                <span> Meet Our Customers</span>
+                <span> {t("hero.meetCustomers")}</span>
 
                 <ChevronRight className="ml-1 inline-block size-3" />
               </Link>
@@ -222,18 +228,19 @@ export function HeroSection() {
   );
 }
 
-const menuItems = [
-  { name: "Features", href: "#link" },
-  { name: "Solution", href: "#link" },
-  { name: "Pricing", href: "#link" },
-  { name: "About", href: "#link" },
-];
-
 export const HeroHeader = () => {
   const [menuState, setMenuState] = React.useState(false);
   const [scrolled, setScrolled] = React.useState(false);
+  const { t } = useTranslation();
 
   const { scrollYProgress } = useScroll();
+
+  const menuItems = [
+    { name: t("navigation.features"), href: "#link" },
+    { name: t("navigation.solution"), href: "#link" },
+    { name: t("navigation.pricing"), href: "#link" },
+    { name: t("navigation.about"), href: "#link" },
+  ];
 
   React.useEffect(() => {
     const unsubscribe = scrollYProgress.on("change", (latest) => {
@@ -303,15 +310,16 @@ export const HeroHeader = () => {
                 </ul>
               </div>
               <div className="flex w-full flex-col space-y-3 sm:flex-row sm:gap-3 sm:space-y-0 md:w-fit sm:items-center">
+                <LanguageSwitcher />
                 <ThemeToggle />
                 <Button asChild variant="outline" size="sm">
                   <Link href="/login">
-                    <span>Login</span>
+                    <span>{t("navigation.login")}</span>
                   </Link>
                 </Button>
                 <Button asChild size="sm">
                   <Link href="/register">
-                    <span>Sign Up</span>
+                    <span>{t("navigation.signUp")}</span>
                   </Link>
                 </Button>
               </div>

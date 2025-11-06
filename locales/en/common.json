@@ -1,0 +1,128 @@
+{
+  "navigation": {
+    "features": "Features",
+    "solution": "Solution",
+    "pricing": "Pricing",
+    "about": "About",
+    "login": "Login",
+    "signUp": "Sign Up"
+  },
+  "hero": {
+    "title": "Build and Ship 10x faster with NS",
+    "description": "Tailwindcss highly customizable components for building modern websites and applications that look and feel the way you mean it.",
+    "startBuilding": "Start Building",
+    "requestDemo": "Request a demo",
+    "meetCustomers": "Meet Our Customers"
+  },
+  "features": {
+    "badge": "shadcnblocks.com",
+    "heading": "A Collection of Components Built With Shadcn & Tailwind",
+    "description": "Join us to build flawless web solutions.",
+    "tabs": {
+      "boostRevenue": {
+        "label": "Boost Revenue",
+        "badge": "Modern Tactics",
+        "title": "Make your site a true standout.",
+        "description": "Discover new web trends that help you craft sleek, highly functional sites that drive traffic and convert leads into customers.",
+        "buttonText": "See Plans"
+      },
+      "higherEngagement": {
+        "label": "Higher Engagement",
+        "badge": "Expert Features",
+        "title": "Boost your site with top-tier design.",
+        "description": "Use stellar design to easily engage users and strengthen their loyalty. Create a seamless experience that keeps them coming back for more.",
+        "buttonText": "See Tools"
+      },
+      "stunningLayouts": {
+        "label": "Stunning Layouts",
+        "badge": "Elite Solutions",
+        "title": "Build an advanced web experience.",
+        "description": "Lift your brand with modern tech that grabs attention and drives action. Create a digital experience that stands out from the crowd.",
+        "buttonText": "See Options"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What our users say",
+    "description": "See what our customers have to say about us.",
+    "items": [
+      {
+        "text": "This ERP revolutionized our operations, streamlining finance and inventory. The cloud-based platform keeps us productive, even remotely.",
+        "name": "Briana Patton",
+        "role": "Operations Manager"
+      },
+      {
+        "text": "Implementing this ERP was smooth and quick. The customizable, user-friendly interface made team training effortless.",
+        "name": "Bilal Ahmed",
+        "role": "IT Manager"
+      },
+      {
+        "text": "The support team is exceptional, guiding us through setup and providing ongoing assistance, ensuring our satisfaction.",
+        "name": "Saman Malik",
+        "role": "Customer Support Lead"
+      },
+      {
+        "text": "This ERP's seamless integration enhanced our business operations and efficiency. Highly recommend for its intuitive interface.",
+        "name": "Omar Raza",
+        "role": "CEO"
+      },
+      {
+        "text": "Its robust features and quick support have transformed our workflow, making us significantly more efficient.",
+        "name": "Zainab Hussain",
+        "role": "Project Manager"
+      },
+      {
+        "text": "The smooth implementation exceeded expectations. It streamlined processes, improving overall business performance.",
+        "name": "Aliza Khan",
+        "role": "Business Analyst"
+      },
+      {
+        "text": "Our business functions improved with a user-friendly design and positive customer feedback.",
+        "name": "Farhan Siddiqui",
+        "role": "Marketing Director"
+      },
+      {
+        "text": "They delivered a solution that exceeded expectations, understanding our needs and enhancing our operations.",
+        "name": "Sana Sheikh",
+        "role": "Sales Manager"
+      },
+      {
+        "text": "Using this ERP, our online presence and conversions significantly improved, boosting business performance.",
+        "name": "Hassan Ali",
+        "role": "E-commerce Manager"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions",
+    "description": "Here are some common questions and answers that you might encounter when using Efferd. If you don't find the answer you're looking for, feel free to reach out.",
+    "contactText": "Can't find what you're looking for? Contact our",
+    "contactLink": "customer support team",
+    "questions": [
+      {
+        "title": "What is Efferd?",
+        "content": "Efferd is a collection of beautifully crafted Shadcn UI blocks and components, designed to help developers build modern websites with ease."
+      },
+      {
+        "title": "Who can benefit from Efferd?",
+        "content": "Efferd is built for founders, product teams, and agencies that want to accelerate idea validation and delivery."
+      },
+      {
+        "title": "What features does Efferd include?",
+        "content": "Efferd offers a collaborative workspace where you can design and build beautiful web applications, with reusable UI blocks, deployment automation, and comprehensive analytics all in one place. With Efferd, you can streamline your team's workflow and deliver high-quality websites quickly and efficiently."
+      },
+      {
+        "title": "Can I customize components in Efferd?",
+        "content": "Yes. Efferd offers editable design systems and code scaffolding so you can tailor blocks to your brand and workflow."
+      },
+      {
+        "title": "Does Efferd integrate with my existing tools?",
+        "content": "Efferd connects with popular source control, design tools, and cloud providers to fit into your current stack."
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "All rights reserved"
+  }
+}
